@@ -1,0 +1,86 @@
+[
+ {
+  "author": {
+   "key": "2a689011febeb26b",
+   "name": "blacker-0"
+  },
+  "tags": [
+   "末日",
+   "同人",
+   "异能",
+   "穿越",
+   "暗黑"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-07T17:47:33.333Z",
+  "updatedAt": "2026-12-07T17:47:33.868Z",
+  "serial": 1,
+  "id": "blacker-0.tr-wxlc-1",
+  "type": "card",
+  "name": "末日：我打造无限列车·同人双线",
+  "version": "1.0.2",
+  "summary": "《末日：我打造无限列车》的同人卡",
+  "description": "如题，《末日：我打造无限列车》的同人卡，新人试作，抛砖引玉，不喜勿喷。原作小说也很好看，大家可以去看看。",
+  "rating": "15",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": false,
+   "remix": false,
+   "credit": true,
+   "source": "同人：末日：我打造无限列车",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {
+    "mvu": "required",
+    "scripts": "required",
+    "frames": "required",
+    "template": "required",
+    "statusBar": "optional",
+    "cover": "optional"
+   },
+   "items": []
+  },
+  "conflicts": [],
+  "mods": false,
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "7547ba2ea831d8a0c1d1a466a6f02415625765df26b787013f650419bdff9d77",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/blacker-0.tr-wxlc-1.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "blacker-0.tr-wxlc-1-1.0.2.png",
+   "size": 7177100,
+   "sha256": "c1a65a2200f4eb2c65d1f207eb77e703e60229e31a9a959ac5f5b63096be4c22"
+  },
+  "older": [],
+  "contains": {
+   "entries": 2024,
+   "greetings": 3,
+   "regex": 6
+  },
+  "tokens": {
+   "constant": 6019,
+   "total": 345045
+  },
+  "review": {
+   "at": "2026-12-07T17:47:33.868Z",
+   "fileSha256": "c1a65a2200f4eb2c65d1f207eb77e703e60229e31a9a959ac5f5b63096be4c22"
+  }
+ }
+]

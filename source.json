@@ -9,16 +9,22 @@
   "all",
   "15"
  ],
- "serial": 2,
- "updatedAt": "2026-12-07T14:27:44.600Z",
- "expiresAt": "2026-12-21T14:27:44.600Z",
+ "serial": 3,
+ "updatedAt": "2026-12-07T17:47:33.868Z",
+ "expiresAt": "2026-12-21T17:47:33.868Z",
  "minApp": "",
- "shards": [],
+ "shards": [
+  {
+   "file": "shards/cards-0001.json",
+   "sha256": "f874d112e08f2c453a7cde6297278d8f721277f64f16ab742b0713c25f713140",
+   "count": 1
+  }
+ ],
  "featured": [],
  "revoked": "revoked.json",
  "revokedSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
  "authors": "authors.json",
- "authorsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+ "authorsSha256": "8992d878a5ee645001a72403c3296e8ebe48ae96b835db04c167cfe36942bb7f",
  "backend": [
   "https://api.cicatavern.com/v1"
  ],

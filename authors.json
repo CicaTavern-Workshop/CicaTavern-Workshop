@@ -1,1 +1,16 @@
-{}
+{
+ "f64cf6533532251a": {
+  "handle": "cicala",
+  "name": "cicala",
+  "publicKey": "MCowBQYDK2VwAyEA4SaKYXFGVwo/fwfX7I6lRdBEK7WEMCOomO4Nb3eRDGs=",
+  "since": "2026-12-07",
+  "formerKeys": []
+ },
+ "2a689011febeb26b": {
+  "handle": "blacker-0",
+  "name": "blacker-0",
+  "publicKey": "MCowBQYDK2VwAyEAZqoVjefbkgM66J696ArhjYWsJUpDAUqJOu6B9ehzEnA=",
+  "since": "2026-12-07",
+  "formerKeys": []
+ }
+}
