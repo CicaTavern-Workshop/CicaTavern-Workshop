@@ -1,0 +1,27 @@
+{
+ "format": "cicatavern-workshop",
+ "version": 1,
+ "id": "official",
+ "name": "CicaTavern 工坊",
+ "maintainer": "",
+ "about": "",
+ "ratings": [
+  "all",
+  "15"
+ ],
+ "serial": 1,
+ "updatedAt": "2026-12-06T17:36:16.275Z",
+ "expiresAt": "2026-12-20T17:36:16.275Z",
+ "minApp": "",
+ "shards": [],
+ "featured": [],
+ "revoked": "revoked.json",
+ "revokedSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+ "authors": "authors.json",
+ "authorsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+ "backend": [
+  "https://api.cicatavern.com/v1"
+ ],
+ "notices": [],
+ "publicKey": "MCowBQYDK2VwAyEAQSzzIJe3DVeAm2IaFzCKSJaOdNtd0o7Mdzwhu6uEqBk="
+}
