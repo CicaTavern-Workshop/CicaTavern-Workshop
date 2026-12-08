@@ -1,0 +1,299 @@
+[
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "事件",
+   "随机化",
+   "抽卡",
+   "自由度",
+   "插件"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T04:33:50.485Z",
+  "updatedAt": "2026-12-08T04:34:19.591Z",
+  "serial": 1,
+  "id": "cicala.randomevent",
+  "type": "plugin",
+  "name": "随机事件牌堆",
+  "version": "1.0.0",
+  "summary": "故事太平淡、卡住了、或者就想来点意外？点「抽一张事件」吧！",
+  "description": "抽到的事（有人敲门、突然下雨、旧识出现……）会在下一轮自然地发生。\n\n内置六副牌：通用、日常与恋爱、奇幻冒险、武侠江湖、悬疑与怪谈、科幻。也可以自己写牌堆（一行一张），导出来分享给别人。可以开「惊喜模式」，抽到什么先不告诉你；也可以让它每轮有一定机会自动抽。\n\n不调模型、不联网、不替你发消息。\n\n能做的事：\n读写这段故事的状态数值\n给模型加额外的指示\n在输入框上方加按钮\n在右栏放一块面板\n在 设置 → 更多 → 插件 里放自己的设置页",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": false,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "inject",
+    "buttons",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "1e87f68c87c8ef95c7fe34f0b8fafb51795a9b4d743c4c6ed3e85ab3e78a231e",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.randomevent.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.randomevent-1.0.0.json",
+   "size": 89143,
+   "sha256": "ad1663e01b6f8bab1c268c9aafa47c04acb3eae481a0263b35579a943f2916bb"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T04:34:19.591Z",
+   "fileSha256": "ad1663e01b6f8bab1c268c9aafa47c04acb3eae481a0263b35579a943f2916bb"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "双语",
+   "翻译",
+   "插件"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T04:33:50.721Z",
+  "updatedAt": "2026-12-08T04:34:19.591Z",
+  "serial": 1,
+  "id": "cicala.doublelanguage",
+  "type": "plugin",
+  "name": "双语对照",
+  "version": "1.0.0",
+  "summary": "想玩英文、日文的角色卡，又怕看不懂？这个插件在右栏给出回复的译文，可以一段原文一段译文对照着看，也可以只看译文。",
+  "description": "能做的事：\n读写这段故事的状态数值\n读和修改最近的几条消息\n在输入框上方加按钮\n自己调用模型（每次都计费）\n在右栏放一块面板\n故事正文保持原文，味道不变。\n在 设置 → 更多 → 插件 里放自己的设置页\n\n点输入框上方的「翻译最新回复」就翻；也可以打开「回复是外文时自动翻」。人名和专有名词可以按卡写一份译法表，翻得前后一致。翻过的会存下来，切回来不再花钱。\n\n注意：每翻译一条都会调用一次你在用的模型，按一轮对话计费。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": false,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages",
+    "buttons",
+    "model",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "dcad7e123ba7e3696aba15feda912835e4382dcb833a302535fc780542483e2e",
+   "why": {
+    "model": "用来翻译成第二语言"
+   },
+   "read": true
+  },
+  "thumb": "thumbs/cicala.doublelanguage.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.doublelanguage-1.0.0.json",
+   "size": 61182,
+   "sha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T04:34:19.591Z",
+   "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "骰子",
+   "跑团",
+   "自由度",
+   "玩法",
+   "插件"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T04:33:50.962Z",
+  "updatedAt": "2026-12-08T04:34:19.591Z",
+  "serial": 1,
+  "id": "cicala.dicepro",
+  "type": "plugin",
+  "name": "掷骰与检定",
+  "version": "1.0.0",
+  "summary": "可自定义骰式的随时可用的骰子插件！",
+  "description": "输入框上方多三个按钮：掷 d20、掷 d100、再掷一次。右栏的面板里可以写骰式（2d6+3、优势、劣势都行）、检定什么、难度，掷出来的结果会在下一轮告诉模型，模型照结果写：成功就成，失败就写失败的后果。也可以暗骰，只自己看。掷的时候有骰子动画，简约、古风、怀旧游戏机、撞色四种样式可选。\n\n两种规则：d20（掷到难度或更高算成功）和 d100（掷到技能值或更低算成功，带困难、极难成功）。每段对话各记各的。\n\n不调模型、不联网、不替你发消息。\n\n能做的事：\n读写这段故事的状态数值\n给模型加额外的指示\n在输入框上方加按钮\n在右栏放一块面板\n在 设置 → 更多 → 插件 里放自己的设置页\n（它能给模型加指示或改设定：模型可能照着写出带脚本的界面。）",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": false,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "inject",
+    "buttons",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "9f45fdfd0b6950052fa1a57eafcd3498567fbf26f3ad9430a61b2ac4631ac895",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.dicepro.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.dicepro-1.0.0.json",
+   "size": 134163,
+   "sha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T04:34:19.591Z",
+   "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "收藏",
+   "记录",
+   "插件"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T04:33:51.200Z",
+  "updatedAt": "2026-12-08T04:34:19.591Z",
+  "serial": 1,
+  "id": "cicala.goldensentense",
+  "type": "plugin",
+  "name": "金句收藏",
+  "version": "1.0.0",
+  "summary": "角色说了一句戳心的话、某段写得特别好？把它们收藏起来随时反复享用吧~",
+  "description": "点输入框上方的「收藏金句」，在右栏点选要留的句子就收好了。所有对话、所有卡的收藏放在一起，可以搜、按卡看、写备注，也能导出成 Markdown，或者在别的设备上导回来。\n\n只读回复，不改任何内容；不调模型、不联网。\n\n能做的事：\n读和修改最近的几条消息\n在输入框上方加按钮\n在右栏放一块面板",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": false,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 2,
+   "server": 0,
+   "page": 2,
+   "uses": [
+    "messages",
+    "buttons",
+    "panel"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "7f127590f1217d8141bcb861cb49c7ce36cbbddc47974f3482bd5c19bc8641af",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.goldensentense.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.goldensentense-1.0.0.json",
+   "size": 56898,
+   "sha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T04:34:19.591Z",
+   "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
+  }
+ }
+]
