@@ -70,7 +70,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T05:36:56.790Z",
+   "at": "2026-12-08T06:01:59.608Z",
    "fileSha256": "ad1663e01b6f8bab1c268c9aafa47c04acb3eae481a0263b35579a943f2916bb"
   }
  },
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T05:36:56.790Z",
+   "at": "2026-12-08T06:01:59.608Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -221,7 +221,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T05:36:56.790Z",
+   "at": "2026-12-08T06:01:59.608Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -292,8 +292,232 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T05:36:56.790Z",
+   "at": "2026-12-08T06:01:59.608Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "时间",
+   "天气",
+   "日常",
+   "工具"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T05:55:53.422Z",
+  "updatedAt": "2026-12-08T05:55:53.422Z",
+  "serial": 1,
+  "id": "cicala.story-clock",
+  "type": "plugin",
+  "name": "故事时间与天气",
+  "version": "1.0.0",
+  "summary": "替故事记住第几天、什么时段、什么天气。",
+  "description": "长故事里模型常常记不清时间：刚天黑又是午后，三天的事写成一天。这个插件在右栏记着「第几天 · 什么时段 · 什么天气」，每一轮都告诉模型，让它照着写。\n\n输入框上方有「推进时段」「到第二天」两个按钮；面板里可以调天数、时段、天气，写备注（中秋节、停电……）。设置里能改时段的叫法、天气表，用「第 N 天」或「从 4 月 1 日开始」的写法，也可以每几轮自动往前推。\n\n每段对话各记各的。不调模型、不联网、不替你发消息。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "inject",
+    "buttons",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "6e5acc683d035767aa5058aadc1f2c1880f2c3b7ba8aeda3877872fb24ab52cb",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.story-clock.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.story-clock-1.0.0.json",
+   "size": 64944,
+   "sha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T06:01:59.608Z",
+   "fileSha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "MVU",
+   "变量可视化",
+   "曲线"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T05:55:53.956Z",
+  "updatedAt": "2026-12-08T05:55:53.956Z",
+  "serial": 1,
+  "id": "cicala.statchart",
+  "type": "plugin",
+  "name": "数值曲线",
+  "version": "1.0.0",
+  "summary": "把卡里的好感度、金币这些数值画成随轮数变化的曲线。",
+  "description": "有些卡的状态栏只看得到现在的数。这个插件在右栏把卡里每个数值画成一条曲线：比如\n好感度是哪几轮涨上来的，金币是哪一轮少了一大截，一眼就看到。\n鼠标移到点上看那一轮的值；可以只看最近 20 轮、50 轮，也可以选只画哪几个数值。\n\n回滚、重新生成、在「状态」里手改数值，曲线都会跟着变。只读，不改任何数值，不调模型、不联网。\n\n注意：要卡里有数值（MVU 变量）才有东西可画哦。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 2,
+   "server": 0,
+   "page": 2,
+   "uses": [
+    "vars",
+    "messages",
+    "panel"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "d2784d375d4f3413c93e2925ebfa31206437ec645cbec9da939b7c3cbb1360c1",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.statchart.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.statchart-1.0.0.json",
+   "size": 41501,
+   "sha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T06:01:59.608Z",
+   "fileSha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "-",
+   "日记",
+   "角色",
+   "内心",
+   "模型",
+   "-"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-08T05:59:23.068Z",
+  "updatedAt": "2026-12-08T05:59:23.068Z",
+  "serial": 1,
+  "id": "cicala.diary",
+  "type": "plugin",
+  "name": "角色日记",
+  "version": "1.0.0",
+  "summary": "隔一阵子让角色写一篇日记，看看 TA 心里怎么想，不进故事。",
+  "description": "故事里只看得到角色当面说的话。这个插件让角色写日记：最近发生了什么、TA 心里怎么想、对你的角色是什么印象，都写在右栏，不进故事、不影响剧情。\n\n点输入框上方的「写一篇日记」就写一篇；也可以在设置里打开每 5、10、20 轮自动写。能选篇幅、换一个角色来写、加额外的要求（比如用文言文）。日记可以导出成 Markdown。\n\n注意：每写一篇都会调用一次你在用的模型，按一轮对话计费。默认只在你点按钮时写。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": false,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages",
+    "buttons",
+    "model",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "bceb5814a07b09fcad6dfa97ab87cc2d831ded9205860f9ffb560524ce401573",
+   "why": {
+    "model": "让角色根据最近的剧情写一篇日记，显示在右栏，不进故事。默认只在玩家点按钮时调用；自动写要玩家在设置里打开。"
+   },
+   "read": true
+  },
+  "thumb": "thumbs/cicala.diary.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.diary-1.0.0.json",
+   "size": 49538,
+   "sha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-08T06:01:59.608Z",
+   "fileSha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
   }
  }
 ]
