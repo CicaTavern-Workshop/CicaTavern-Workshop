@@ -13,7 +13,7 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-07T17:47:33.333Z",
-  "updatedAt": "2026-12-08T04:34:19.591Z",
+  "updatedAt": "2026-12-08T04:52:38.859Z",
   "serial": 1,
   "id": "blacker-0.tr-wxlc-1",
   "type": "card",
@@ -79,7 +79,7 @@
    "total": 345045
   },
   "review": {
-   "at": "2026-12-08T04:34:19.591Z",
+   "at": "2026-12-08T04:52:38.859Z",
    "fileSha256": "c1a65a2200f4eb2c65d1f207eb77e703e60229e31a9a959ac5f5b63096be4c22"
   }
  }
