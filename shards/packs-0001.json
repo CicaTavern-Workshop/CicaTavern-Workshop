@@ -13,7 +13,7 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-08T04:33:50.485Z",
-  "updatedAt": "2026-12-08T04:52:38.859Z",
+  "updatedAt": "2026-12-08T05:32:54.052Z",
   "serial": 1,
   "id": "cicala.randomevent",
   "type": "plugin",
@@ -70,7 +70,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T04:52:38.859Z",
+   "at": "2026-12-08T05:32:54.052Z",
    "fileSha256": "ad1663e01b6f8bab1c268c9aafa47c04acb3eae481a0263b35579a943f2916bb"
   }
  },
@@ -86,7 +86,7 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-08T04:33:50.721Z",
-  "updatedAt": "2026-12-08T04:52:38.859Z",
+  "updatedAt": "2026-12-08T05:32:54.052Z",
   "serial": 1,
   "id": "cicala.doublelanguage",
   "type": "plugin",
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T04:52:38.859Z",
+   "at": "2026-12-08T05:32:54.052Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -164,7 +164,7 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-08T04:33:50.962Z",
-  "updatedAt": "2026-12-08T04:52:38.859Z",
+  "updatedAt": "2026-12-08T05:32:54.052Z",
   "serial": 1,
   "id": "cicala.dicepro",
   "type": "plugin",
@@ -221,7 +221,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T04:52:38.859Z",
+   "at": "2026-12-08T05:32:54.052Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -237,7 +237,7 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-08T04:33:51.200Z",
-  "updatedAt": "2026-12-08T04:52:38.859Z",
+  "updatedAt": "2026-12-08T05:32:54.052Z",
   "serial": 1,
   "id": "cicala.goldensentense",
   "type": "plugin",
@@ -292,7 +292,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T04:52:38.859Z",
+   "at": "2026-12-08T05:32:54.052Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
   }
  },
@@ -307,7 +307,7 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-08T04:51:56.608Z",
-  "updatedAt": "2026-12-08T04:52:38.859Z",
+  "updatedAt": "2026-12-08T05:32:54.052Z",
   "serial": 1,
   "id": "cicala.geminiunlock",
   "type": "plugin",
@@ -365,7 +365,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T04:52:38.859Z",
+   "at": "2026-12-08T05:32:54.052Z",
    "fileSha256": "ff8c40bd2256b289a65b37fa628be3363b79a575a305d3c630be6093b0bcd57f"
   }
  }
