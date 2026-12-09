@@ -70,7 +70,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "ad1663e01b6f8bab1c268c9aafa47c04acb3eae481a0263b35579a943f2916bb"
   }
  },
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -221,7 +221,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -292,7 +292,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
   }
  },
@@ -366,7 +366,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
   }
  },
@@ -437,7 +437,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
   }
  },
@@ -516,8 +516,147 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-08T06:01:59.608Z",
+   "at": "2026-12-09T03:49:52.280Z",
    "fileSha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
+  }
+ },
+ {
+  "author": {
+   "key": "cbe5316358ee8a2d",
+   "name": "催眠大师"
+  },
+  "tags": [],
+  "language": "zh",
+  "createdAt": "2026-12-09T03:48:01.635Z",
+  "updatedAt": "2026-12-09T03:48:01.635Z",
+  "serial": 1,
+  "id": "cuimdashi.yuyo",
+  "type": "plugin",
+  "name": "参考小说的文风参考",
+  "version": "1.0.0",
+  "summary": "给它几本小说，会抽取段落 ，AI 就会照着那个味儿写。",
+  "description": "导入一本你喜欢的小说，「参考小说」每轮从书里挑一段和当前剧情最贴近的原文，跟着你这句话一起发给模型，让模型照着这段的写法写——句子长短、标点习惯、叙述和对白怎么交替，都是现成的样子。\n\n挑哪一段在手机上算，不调用模型，不多花钱；这段只在这次请求里出现，不会留在后面的对话里，也不拖慢上下文。书可以放好几本，每轮随机换一本；点开书名还能读、能改错字。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": false,
+   "remix": false,
+   "credit": false,
+   "source": "改编",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "messages",
+    "inject",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "019f28a75b66d6c46ab01924b383262d1f619f3ff890d0fa02f5545ff3ea00aa",
+   "why": {},
+   "read": true
+  },
+  "thumb": "",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cuimdashi.yuyo-1.0.0.json",
+   "size": 47075,
+   "sha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-09T03:49:52.280Z",
+   "fileSha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
+  }
+ },
+ {
+  "author": {
+   "key": "fa22823adb4fdf45",
+   "name": "o3o"
+  },
+  "tags": [],
+  "language": "zh",
+  "createdAt": "2026-12-09T03:48:16.640Z",
+  "updatedAt": "2026-12-09T03:48:16.640Z",
+  "serial": 1,
+  "id": "o3o.qrsusu",
+  "type": "plugin",
+  "name": "QR 导入器",
+  "version": "1.0.0",
+  "summary": "用来导入酒馆qr的，可以设置自动发送和自己新建qr。",
+  "description": "",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": false,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages",
+    "send",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "025388cb036d9e5658bd026dff09726a142eed3c46fd2584a322ce1a42a6892c",
+   "why": {
+    "send": "是用来导入酒馆qr的脚本，可以新建qr和设置自动发送"
+   },
+   "read": true
+  },
+  "thumb": "",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "o3o.qrsusu-1.0.0.json",
+   "size": 118068,
+   "sha256": "0313cf686a5b69b1e9a0bf38471f1b6558c2601b4a759f2df700023c9f3a1c7c"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-09T03:49:52.280Z",
+   "fileSha256": "0313cf686a5b69b1e9a0bf38471f1b6558c2601b4a759f2df700023c9f3a1c7c"
   }
  }
 ]
