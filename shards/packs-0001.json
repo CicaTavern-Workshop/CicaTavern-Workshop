@@ -71,7 +71,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -217,7 +217,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
   }
  },
@@ -291,7 +291,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
   }
  },
@@ -362,7 +362,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
   }
  },
@@ -441,7 +441,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
   }
  },
@@ -509,7 +509,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
   }
  },
@@ -595,7 +595,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "5a479fa7ed0dccdd4c02f82b436d74efbf5e61fb63c648aee732da6ca795586d"
   }
  },
@@ -684,8 +684,81 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-11T09:59:55.715Z",
+   "at": "2026-12-11T13:02:07.994Z",
    "fileSha256": "de723cd19e523adcde91eaee391e759496743b263965fa547af8f0624957828f"
+  }
+ },
+ {
+  "author": {
+   "key": "f15f62eecc1cd123",
+   "name": "度"
+  },
+  "tags": [],
+  "language": "zh",
+  "createdAt": "2026-12-11T13:01:04.205Z",
+  "updatedAt": "2026-12-11T13:01:04.205Z",
+  "serial": 1,
+  "id": "91.91",
+  "type": "plugin",
+  "name": "背包面板 0.40",
+  "version": "1.0.0",
+  "summary": "可以用于修改背包、状态、技能、钱包、商店、任务一体化的游戏化面板，与剧情双向联动，无需修改角色",
+  "description": "一体化面板，支持调整、添加背包、状态、技能、钱包、商店与任务，并与剧情双向联动，无需修改角色卡。感谢 @小蝉 老哥帮我修复 bug🌹",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": false,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages",
+    "inject",
+    "buttons",
+    "model",
+    "panel",
+    "settings"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "d6055e40565471359cf789d7bc18f87cca3400ae34c254505a73823ea8674562",
+   "why": {
+    "model": "调用当前API进行修改或添加"
+   },
+   "read": true
+  },
+  "thumb": "thumbs/91.91.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "91.91-1.0.0.json",
+   "size": 510352,
+   "sha256": "bd4288bf48e68f102429ecf4b300048c81e0a07f0efa95c416e660e5cbf173ef"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-11T13:02:07.994Z",
+   "fileSha256": "bd4288bf48e68f102429ecf4b300048c81e0a07f0efa95c416e660e5cbf173ef"
   }
  }
 ]
