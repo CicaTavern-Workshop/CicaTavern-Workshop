@@ -2,7 +2,7 @@
  {
   "author": {
    "key": "2a689011febeb26b",
-   "name": "blacker-0"
+   "name": "是零也是一，我是初代机"
   },
   "tags": [
    "末日",
@@ -79,8 +79,93 @@
    "total": 345045
   },
   "review": {
-   "at": "2026-12-11T13:02:07.994Z",
+   "at": "2026-12-14T06:37:25.028Z",
    "fileSha256": "c1a65a2200f4eb2c65d1f207eb77e703e60229e31a9a959ac5f5b63096be4c22"
+  }
+ },
+ {
+  "author": {
+   "key": "2a689011febeb26b",
+   "name": "是零也是一，我是初代机"
+  },
+  "tags": [
+   "原创",
+   "西幻",
+   "中世纪",
+   "骑士",
+   "类权游",
+   "异界",
+   "家族"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-14T06:29:02.800Z",
+  "updatedAt": "2026-12-14T06:29:02.800Z",
+  "serial": 1,
+  "id": "blacker-0.zldu",
+  "type": "card",
+  "name": "真灵大陆·开荒纪",
+  "version": "1.0.0",
+  "summary": "时势造英雄",
+  "description": "抛砖引玉，不喜勿喷",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": false,
+   "remix": false,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "",
+   "features": {
+    "mvu": "required",
+    "frames": "required",
+    "statusBar": "optional",
+    "cover": "optional",
+    "game": "optional"
+   },
+   "items": []
+  },
+  "conflicts": [],
+  "mods": false,
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "04fef0ceeee7aa89fbb1cf233d8874e53f05468d2bca2d1d3466b3baa3496802",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/blacker-0.zldu.png",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "blacker-0.zldu-1.0.0.cicapack",
+   "size": 1056902,
+   "sha256": "06919a17e00258657439cbbc4ec06dda3a462bd845750acfee3702b98c018cf3"
+  },
+  "older": [],
+  "contains": {
+   "entries": 103,
+   "greetings": 4,
+   "regex": 15
+  },
+  "tokens": {
+   "constant": 8128,
+   "total": 40538
+  },
+  "review": {
+   "at": "2026-12-14T06:37:25.028Z",
+   "fileSha256": "06919a17e00258657439cbbc4ec06dda3a462bd845750acfee3702b98c018cf3"
   }
  }
 ]
