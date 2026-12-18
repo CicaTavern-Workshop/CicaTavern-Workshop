@@ -9,19 +9,19 @@
   "all",
   "15"
  ],
- "serial": 14,
- "updatedAt": "2026-12-16T03:50:47.609Z",
- "expiresAt": "2026-12-30T03:50:47.609Z",
+ "serial": 16,
+ "updatedAt": "2026-12-18T14:50:00.577Z",
+ "expiresAt": "2027-01-01T14:50:00.577Z",
  "minApp": "",
  "shards": [
   {
    "file": "shards/cards-0001.json",
-   "sha256": "8f2f4ce8bbb87ae89929c9758c188dc3318d168a495a9f0ee0295397e47ad9a5",
-   "count": 2
+   "sha256": "ff010d15ec24cb73c46b6de0a939320fc984da773e27bb9a883d0f8a4a7fe56f",
+   "count": 3
   },
   {
    "file": "shards/packs-0001.json",
-   "sha256": "21875cf727dad1f0710211a9d632b391731d2fde9e160116177c492b39241a7f",
+   "sha256": "84f843e13f89ea22177ca92aaf1321039f70651b34b63745f5e419433f70ce52",
    "count": 10
   }
  ],
@@ -29,7 +29,7 @@
  "revoked": "revoked.json",
  "revokedSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
  "authors": "authors.json",
- "authorsSha256": "5d0c654be022612fad9be5f7371ce8e67e3037d7a75d07c4aa2bf6795bcd55db",
+ "authorsSha256": "908a06fd6d3f6e29dd2da94a6fee022cf41dffd7e1f0fb76640aa9c9cd451b6c",
  "backend": [
   "https://api.cicatavern.com/v1"
  ],
