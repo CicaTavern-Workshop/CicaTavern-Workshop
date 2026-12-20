@@ -71,7 +71,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -217,7 +217,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
   }
  },
@@ -291,7 +291,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
   }
  },
@@ -362,7 +362,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
   }
  },
@@ -441,7 +441,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
   }
  },
@@ -509,7 +509,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
   }
  },
@@ -595,7 +595,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "5a479fa7ed0dccdd4c02f82b436d74efbf5e61fb63c648aee732da6ca795586d"
   }
  },
@@ -684,7 +684,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "de723cd19e523adcde91eaee391e759496743b263965fa547af8f0624957828f"
   }
  },
@@ -778,8 +778,160 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-18T14:50:00.577Z",
+   "at": "2026-12-20T05:49:12.404Z",
    "fileSha256": "c6d00e40a7a5cf28c95d426652e6181d0befc25273eaa3384896143ff1e073fb"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "长期记忆",
+   "剧情辅助",
+   "记忆管理",
+   "长篇剧情",
+   "时间线",
+   "人物关系",
+   "伏笔追踪"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-20T05:48:25.740Z",
+  "updatedAt": "2026-12-20T05:48:25.740Z",
+  "serial": 1,
+  "id": "cicala.story-journal",
+  "type": "plugin",
+  "name": "剧情手记",
+  "version": "1.0.0",
+  "summary": "长期记忆Plus: 把散落在记忆簿里的故事整理成时间线、人物线索与未完伏笔，让每一段长篇剧情都有迹可循。",
+  "description": "还记得几十轮前许下的约定吗？那把钥匙最后落在了谁的手里？又有哪些秘密，只有特定的人知道？\n剧情手记是一款为长篇角色扮演设计的记忆辅助插件。它与酒馆内置的长期记忆簿配合使用，帮助你回顾故事、梳理线索、核对记忆。\n\n【主要功能】\n· 剧情时间线：按照记忆来源梳理故事进展，支持关键词搜索、分类和轮次筛选。\n· 人物线索：从人物出发，查找相关事件以及不同人物之间的共同线索。\n· 伏笔追踪：集中查看尚未完成的约定，以及值得继续关注的剧情线索。\n· 事物变迁：追踪反复出现的物品与关键词，回顾它们在故事中的变化。\n· 记忆核对：并排比较相似或可能存在矛盾的记忆，支持撰写修订草稿。\n· 人物视角：根据已有的知情人标注，筛选特定人物能够参考的记忆。\n· 剧情参考：输入接下来想聊的话题，按照相关性和字数限制，试选一份可供参考的记忆摘录。\n\n【使用说明】\n安装并启用插件后，开启聊天中的长期记忆功能，在右侧栏打开「剧情手记」即可使用。\n剧情手记与内置记忆簿共用同一份记忆，无需二选一。插件负责查阅、梳理与核对，不会重复生成记忆，也不会自动向 AI 注入额外内容。\n如需正式修改或删除记忆，请前往内置记忆簿操作。手记中的草稿请及时复制保存。\n插件本身不联网，不额外调用模型，不产生额外模型费用。\n支持 CicaTavern 3.2.0 及以上版本，部分人物视角与剧情标注功能需要新版记忆簿支持。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "3.2.0",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 1,
+   "server": 0,
+   "page": 1,
+   "uses": [
+    "system",
+    "panel"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "2fcb166b46a7f6be4d4d3f5b155b58e03c1186339ef13e71ab82c8216f6c611d",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.story-journal.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.story-journal-1.0.0.json",
+   "size": 59057,
+   "sha256": "9b57e402a908a676cac562945d44988ad54ec7fdb6947793c93e3a30360877e2"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-20T05:49:12.404Z",
+   "fileSha256": "9b57e402a908a676cac562945d44988ad54ec7fdb6947793c93e3a30360877e2"
+  }
+ },
+ {
+  "author": {
+   "key": "f64cf6533532251a",
+   "name": "小蝉"
+  },
+  "tags": [
+   "对话切换",
+   "快捷操作",
+   "悬浮窗",
+   "轮盘",
+   "界面增强"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-20T05:48:26.300Z",
+  "updatedAt": "2026-12-20T05:48:26.300Z",
+  "serial": 1,
+  "id": "cicala.chat-orbit",
+  "type": "plugin",
+  "name": "对话轮盘",
+  "version": "1.0.0",
+  "summary": "一个随手呼出的悬浮轮盘，在不同角色卡/对话之间快速切换，告别反复翻找聊天列表。",
+  "description": "同时开了好几个故事，想换个角色聊聊，又不想每次都翻找聊天列表？\n对话轮盘为聊天界面增加了一个轻巧的悬浮入口，让你随时在不同故事之间自由穿梭。\n\n【主要功能】\n· 最近对话：快速回到最近聊过的故事。\n· 本卡对话：查看当前角色的不同对话，方便切换不同剧情线。\n· 角色卡：直接切换到其他角色，开启另一段故事。\n· 滑动选择：沿轮盘滑动预览，松手即可切换，滑回中心即可取消。\n· 自由收起：不用时可以收纳到屏幕边缘，减少对聊天界面的遮挡。\n· 键盘操作：支持方向键、回车和翻页快捷键。\n\n【使用说明】\n安装并启用插件后，点击悬浮球即可展开轮盘。首次使用需要授权读取导航信息和切换对话。\n插件不会读取聊天正文，不会修改剧情内容，不联网，也不会额外消耗模型额度。\n需要 CicaTavern 3.2.1 或更高版本，并支持插件悬浮窗功能。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "",
+  "requires": {
+   "app": "3.2.1",
+   "features": {
+    "pluginOverlayV1": "required"
+   },
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 1,
+   "server": 0,
+   "page": 1,
+   "uses": [
+    "overlay",
+    "navigationRead",
+    "navigationSwitch"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "a07301de050c5b72470c7f7bce4d4071931c037b28eccf42009daf1eff862a8f",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/cicala.chat-orbit.webp",
+  "previews": [
+   "previews/cicala.chat-orbit-1-777e217e11d1.png",
+   "previews/cicala.chat-orbit-2-6ef303edd9ff.png"
+  ],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "cicala.chat-orbit-1.0.0.json",
+   "size": 23664,
+   "sha256": "3edeb1368a38c9f913c7dd1b5bd38c84634d11242cc32b5a2ebab66472cc249f"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2026-12-20T05:49:12.404Z",
+   "fileSha256": "3edeb1368a38c9f913c7dd1b5bd38c84634d11242cc32b5a2ebab66472cc249f"
   }
  }
 ]
