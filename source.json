@@ -9,20 +9,20 @@
   "all",
   "15"
  ],
- "serial": 20,
- "updatedAt": "2026-12-21T11:21:53.418Z",
- "expiresAt": "2027-01-04T11:21:53.418Z",
+ "serial": 21,
+ "updatedAt": "2026-12-21T15:18:23.735Z",
+ "expiresAt": "2027-01-04T15:18:23.735Z",
  "minApp": "",
  "shards": [
   {
    "file": "shards/cards-0001.json",
-   "sha256": "6f2885cabfeb56061f2c3cf7b75cc7b86ef1c503e91948ebed79398715e0dbe7",
+   "sha256": "974cd947214c92714ab4b48b5dcaed188d6ef1390bff59214f8cc71604bbbd16",
    "count": 3
   },
   {
    "file": "shards/packs-0001.json",
-   "sha256": "a530a9f21d68d4418b01af1e87d57faa6d4107e34f05df87df3ca505b38ec9a7",
-   "count": 12
+   "sha256": "1a8295504a46ebd5442577a8a6c83318f3c404dcd81cbfc7aa2757aec98cc84b",
+   "count": 14
   }
  ],
  "featured": [],
