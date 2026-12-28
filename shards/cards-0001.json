@@ -79,7 +79,7 @@
    "total": 345045
   },
   "review": {
-   "at": "2026-12-28T06:34:14.117Z",
+   "at": "2026-12-28T12:40:06.723Z",
    "fileSha256": "c1a65a2200f4eb2c65d1f207eb77e703e60229e31a9a959ac5f5b63096be4c22"
   }
  },
@@ -164,7 +164,7 @@
    "total": 40538
   },
   "review": {
-   "at": "2026-12-28T06:34:14.117Z",
+   "at": "2026-12-28T12:40:06.723Z",
    "fileSha256": "06919a17e00258657439cbbc4ec06dda3a462bd845750acfee3702b98c018cf3"
   }
  },
@@ -271,8 +271,122 @@
    "total": 22723
   },
   "review": {
-   "at": "2026-12-28T06:34:14.117Z",
+   "at": "2026-12-28T12:40:06.723Z",
    "fileSha256": "eeb2234e53b8a2be70e3214d8f4ed55460772327d2e498d46fc35ee01883f8d3"
+  }
+ },
+ {
+  "author": {
+   "key": "a32eac9061f0e398",
+   "name": "极其猫"
+  },
+  "tags": [
+   "同人",
+   "鸣潮",
+   "骰子",
+   "方块",
+   "卡牌",
+   "策略",
+   "前端",
+   "二创"
+  ],
+  "language": "zh",
+  "createdAt": "2026-12-28T12:40:04.096Z",
+  "updatedAt": "2026-12-28T12:40:04.096Z",
+  "serial": 1,
+  "id": "gemini.fate-dice",
+  "type": "card",
+  "name": "方块对决·命运博弈",
+  "version": "1.1.8",
+  "summary": "鸣潮🎲投骰子游戏，二次创作，纯游戏卡，无剧情。",
+  "description": "《方块对决·命运博弈》CicaTavern 4.0 交互卡片界面作品（v1.1.8）。本角色卡许可证为MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating（许可的详细条款请查看https://github.com/the-shop/mitnc/blob/main/LICENSE）\n\n本角色卡是鸣潮的二次创作。没有剧情，就是个投骰子小游戏。\n一局游戏时间短，节奏快，适合无聊的时候来一局。挑战所有NPC达成全收集吧！\n*角色卡内所有图片素材均为gpt image创作。*\n\n方块游戏玩法请查看大厅界面右上角的📖规则手册。\n\n1. 支持全屏模式（点击右上角 ⛶ 全屏按钮（再次点击恢复），或点击输入框上方的「🎲 全屏棋盘」按钮），不随聊天消息滚动；仅最新楼层渲染可交互大厅，对局进行期间自动锁定聊天输入框防止误建楼层。\n2. 对局内配备独立角色头像对话气泡与「💬 回话」按钮（牌桌实时回怼不新建楼层）。\n3. 支持在主聊天直接挑衅角色主动触发开局、跨场景寻找对手自动建楼层移动、对局结束自动发送战果触发赛后剧情回复。\n4. 辅助模型可在 CicaTavern「设置 → 配图与朗读 → 配图 → 画面提示词 → 辅助模型」中全局指定，未设置时自动使用当前对话模型。\n\n注意：必须关掉“世界书与状态-扫描与状态”中的“模型漏写行动选项时自动补写”功能。\n建议关掉预设中不必要的美化、格式、状态等条目。",
+  "rating": "15",
+  "zone": "sfw",
+  "ratingWhy": [
+   "含轻微暴力和菠菜要素"
+  ],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "同人：鸣潮",
+   "basedOn": null
+  },
+  "credits": [
+   {
+    "name": "Gemini 4 Carbon",
+    "role": "编写游戏代码",
+    "handle": ""
+   },
+   {
+    "name": "Muse AI",
+    "role": "批量处理图片素材",
+    "handle": ""
+   },
+   {
+    "name": "GPT image 2.6 sunburst",
+    "role": "生成图片素材",
+    "handle": ""
+   }
+  ],
+  "changes": "1. 替换了角色卡内全部图片，不再包含鸣潮官方的任何图片素材；\n2. 封面和缩略图替换成漂泊者的初始服装（是鸣潮主角的标准形象），以符合封面的全年龄要求；\n3. 移动端部分UI优化；\n4. 添加license(MITNC-1.1)说明。\n关于上一版对局内对话的处理建议，设计意图便是不会在用户气泡中显示（对局结束会与对局过程一并静默发给模型触发回复），因此不会修改这个特性。",
+  "requires": {
+   "app": "",
+   "features": {
+    "scripts": "required",
+    "frames": "required"
+   },
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 7,
+   "server": 0,
+   "page": 7,
+   "uses": [
+    "vars",
+    "messages",
+    "inject",
+    "buttons",
+    "send",
+    "model"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "e3b173bf73aa13f599b0b0e97a42ea70cc5c634c19e65ec9263e8a9838b874aa",
+   "why": {
+    "send": "自动移动到新场景",
+    "model": "局内对话"
+   },
+   "read": true
+  },
+  "thumb": "thumbs/gemini.fate-dice.webp",
+  "previews": [
+   "previews/gemini.fate-dice-1-4ab52d54f82a.jpg",
+   "previews/gemini.fate-dice-2-a617c97706b2.jpg",
+   "previews/gemini.fate-dice-3-00ddf75b430d.jpg",
+   "previews/gemini.fate-dice-4-5b1800d1b52e.jpg",
+   "previews/gemini.fate-dice-5-352f1e22295b.jpg"
+  ],
+  "file": {
+   "tag": "p-2026-12",
+   "name": "gemini.fate-dice-1.1.8.cicapack",
+   "size": 102571334,
+   "sha256": "ac7508011a2d320fba2f6189bc12fcb13e310fd8c08b64c285dc3d3066b8f3f8"
+  },
+  "older": [],
+  "contains": {
+   "entries": 15,
+   "greetings": 2,
+   "regex": 3
+  },
+  "tokens": {
+   "constant": 2103,
+   "total": 164536
+  },
+  "review": {
+   "at": "2026-12-28T12:40:06.723Z",
+   "fileSha256": "ac7508011a2d320fba2f6189bc12fcb13e310fd8c08b64c285dc3d3066b8f3f8"
   }
  }
 ]

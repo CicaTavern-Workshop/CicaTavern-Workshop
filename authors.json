@@ -56,5 +56,12 @@
   "publicKey": "MCowBQYDK2VwAyEAD+HlnkyATFVgc5DKyiOrTIgZ16ktZbTuEw01JejAf1w=",
   "since": "2026-12-28",
   "formerKeys": []
+ },
+ "a32eac9061f0e398": {
+  "handle": "gemini",
+  "name": "极其猫",
+  "publicKey": "MCowBQYDK2VwAyEAkF2ra6MFnngHM3xQl49ZDajzNoqIcrP+MrIc9YGt5FM=",
+  "since": "2026-12-28",
+  "formerKeys": []
  }
 }
