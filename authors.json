@@ -3,28 +3,28 @@
   "handle": "91",
   "name": "度",
   "publicKey": "MCowBQYDK2VwAyEApHsRsJjnMO+u3bYvpDRaEoEMUqg0Q69Q/cL9Fp81EdI=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "f64cf6533532251a": {
   "handle": "cicala",
   "name": "小蝉",
   "publicKey": "MCowBQYDK2VwAyEA4SaKYXFGVwo/fwfX7I6lRdBEK7WEMCOomO4Nb3eRDGs=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "2a689011febeb26b": {
   "handle": "blacker-0",
   "name": "是零也是一，我是初代机",
   "publicKey": "MCowBQYDK2VwAyEAZqoVjefbkgM66J696ArhjYWsJUpDAUqJOu6B9ehzEnA=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "94d8091d42e0f37d": {
   "handle": "cuimdashi",
   "name": "催眠大师",
   "publicKey": "MCowBQYDK2VwAyEAIj9uhcx4u/u5fwm2YKoDr0v4KvfDkfzA3k/uisOWhOk=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": [
    "MCowBQYDK2VwAyEAQ7KGIzCTYzNN1XvRKh684GTQ8SSiy+25hnid4cWRZdM="
   ]
@@ -33,42 +33,49 @@
   "handle": "o3o",
   "name": "o3o",
   "publicKey": "MCowBQYDK2VwAyEAWzMoTXQjUsjwK0LXTths0G9nQmbpOBg2ctge87yKZkk=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "2788f06528549dcb": {
   "handle": "mll",
   "name": "眠柳",
   "publicKey": "MCowBQYDK2VwAyEAQAoTAbBKotqTpgIychVwRfJVXZNuNDF1H/m2X+nRNpk=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "f06aac39ac48ce52": {
   "handle": "pangzi",
   "name": "pangzi",
   "publicKey": "MCowBQYDK2VwAyEATXgcQKwXxhkJWksCDxXc0dCVbLMoK5Q0tvMndm8y9jM=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "ce2d7cf58a199994": {
   "handle": "natsu",
   "name": "natsu",
   "publicKey": "MCowBQYDK2VwAyEAD+HlnkyATFVgc5DKyiOrTIgZ16ktZbTuEw01JejAf1w=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "a32eac9061f0e398": {
   "handle": "gemini",
   "name": "极其猫",
   "publicKey": "MCowBQYDK2VwAyEAkF2ra6MFnngHM3xQl49ZDajzNoqIcrP+MrIc9YGt5FM=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "formerKeys": []
  },
  "db801d0fc7032b6f": {
   "handle": "znzn",
   "name": "沐",
   "publicKey": "MCowBQYDK2VwAyEAei3wlck0NDD8eUaozvHYwpWXTiafXqwLYSjYOWFIB5I=",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
+  "formerKeys": []
+ },
+ "a4e45828cbfbf306": {
+  "handle": "lantern-desk",
+  "name": "灯下书桌",
+  "publicKey": "MCowBQYDK2VwAyEAHGndXqSvRq9xC5hGe3nfx4mwcyM1dH+z67twvAGMJ20=",
+  "since": "2026-12-30",
   "formerKeys": []
  }
 }
