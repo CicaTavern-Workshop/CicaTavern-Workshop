@@ -59,7 +59,7 @@
   "thumb": "thumbs/cicala.doublelanguage.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.doublelanguage-1.0.0.json",
    "size": 61182,
    "sha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
@@ -71,7 +71,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -134,7 +134,7 @@
   "thumb": "thumbs/cicala.dicepro.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.dicepro-1.0.0.json",
    "size": 134163,
    "sha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -205,7 +205,7 @@
   "thumb": "thumbs/cicala.goldensentense.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.goldensentense-1.0.0.json",
    "size": 56898,
    "sha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
@@ -217,7 +217,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
   }
  },
@@ -279,7 +279,7 @@
   "thumb": "thumbs/cicala.story-clock.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.story-clock-1.0.0.json",
    "size": 64944,
    "sha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
@@ -291,7 +291,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
   }
  },
@@ -350,7 +350,7 @@
   "thumb": "thumbs/cicala.statchart.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.statchart-1.0.0.json",
    "size": 41501,
    "sha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
@@ -362,7 +362,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
   }
  },
@@ -429,7 +429,7 @@
   "thumb": "thumbs/cicala.diary.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.diary-1.0.0.json",
    "size": 49538,
    "sha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
@@ -441,7 +441,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
   }
  },
@@ -497,7 +497,7 @@
   "thumb": "",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cuimdashi.yuyo-1.0.0.json",
    "size": 47075,
    "sha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
@@ -509,7 +509,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
   }
  },
@@ -572,7 +572,7 @@
   "thumb": "",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "o3o.qrsusu-1.0.1.json",
    "size": 114932,
    "sha256": "5a479fa7ed0dccdd4c02f82b436d74efbf5e61fb63c648aee732da6ca795586d"
@@ -582,7 +582,7 @@
     "version": "1.0.0",
     "changes": "",
     "file": {
-     "tag": "p-2026-12",
+     "tag": "p-2027-01",
      "name": "o3o.qrsusu-1.0.0.json",
      "size": 118068,
      "sha256": "0313cf686a5b69b1e9a0bf38471f1b6558c2601b4a759f2df700023c9f3a1c7c"
@@ -595,7 +595,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "5a479fa7ed0dccdd4c02f82b436d74efbf5e61fb63c648aee732da6ca795586d"
   }
  },
@@ -661,7 +661,7 @@
   "thumb": "thumbs/cicala.randomevent.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.randomevent-1.1.0.json",
    "size": 546234,
    "sha256": "de723cd19e523adcde91eaee391e759496743b263965fa547af8f0624957828f"
@@ -671,7 +671,7 @@
     "version": "1.0.0",
     "changes": "",
     "file": {
-     "tag": "p-2026-12",
+     "tag": "p-2027-01",
      "name": "cicala.randomevent-1.0.0.json",
      "size": 89143,
      "sha256": "ad1663e01b6f8bab1c268c9aafa47c04acb3eae481a0263b35579a943f2916bb"
@@ -684,7 +684,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "de723cd19e523adcde91eaee391e759496743b263965fa547af8f0624957828f"
   }
  },
@@ -750,7 +750,7 @@
    "previews/cicala.chat-orbit-2-6ef303edd9ff.png"
   ],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.chat-orbit-1.0.0.json",
    "size": 23664,
    "sha256": "3edeb1368a38c9f913c7dd1b5bd38c84634d11242cc32b5a2ebab66472cc249f"
@@ -762,7 +762,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "3edeb1368a38c9f913c7dd1b5bd38c84634d11242cc32b5a2ebab66472cc249f"
   }
  },
@@ -834,7 +834,7 @@
    "previews/cicala.pocket-comm-3-5cb298895a47.png"
   ],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.pocket-comm-1.0.5.json",
    "size": 150338,
    "sha256": "631d008a62eb8d20212c6af6bd73cd8f9ae4693950c6764bd7af3e9a26070301"
@@ -846,7 +846,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "631d008a62eb8d20212c6af6bd73cd8f9ae4693950c6764bd7af3e9a26070301"
   }
  },
@@ -919,7 +919,7 @@
    "previews/cicala.persona-forge-3-89976e843d4e.png"
   ],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.persona-forge-1.0.5.json",
    "size": 155368,
    "sha256": "6311a7c201f40d1b9665cbd854cfe5077186506a51605a9dc88711dccc370bfb"
@@ -931,102 +931,8 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "6311a7c201f40d1b9665cbd854cfe5077186506a51605a9dc88711dccc370bfb"
-  }
- },
- {
-  "author": {
-   "key": "f15f62eecc1cd123",
-   "name": "度"
-  },
-  "tags": [],
-  "language": "zh",
-  "createdAt": "2026-12-11T13:01:04.205Z",
-  "updatedAt": "2026-12-22T15:59:40.067Z",
-  "serial": 1,
-  "id": "91.91",
-  "type": "plugin",
-  "name": "背包面板 0.45",
-  "version": "1.0.7",
-  "summary": "可以用于修改背包、状态、技能、钱包、商店、任务一体化的游戏化面板，与剧情双向联动，无需修改角色",
-  "description": "一体化面板，支持调整、添加背包、状态、技能、钱包、商店与任务，并与剧情双向联动，无需修改角色卡。感谢 @小蝉 十分感谢老哥帮我修复 bug🌹",
-  "rating": "all",
-  "zone": "sfw",
-  "ratingWhy": [],
-  "terms": {
-   "repost": true,
-   "remix": true,
-   "credit": false,
-   "source": "1",
-   "basedOn": null
-  },
-  "changes": "复用原脚本的对话变量、配置、库存同步与结算机制。原生右栏与快捷窗口互相通知数据变化。切换对话时关闭快捷窗口。等待玩家身份时若已经切走，延迟结果不会再盖住背包。\n- 原版的 MVU 数组及册子识别、回复重生成与版本切换、物品结算、技能、任务、商店和备份格式保留。本次未对某张角色卡单独写入规则，也未改变背包容量或物品数量",
-  "requires": {
-   "app": "",
-   "features": {},
-   "items": []
-  },
-  "conflicts": [],
-  "scripts": {
-   "count": 3,
-   "server": 0,
-   "page": 3,
-   "uses": [
-    "vars",
-    "messages",
-    "inject",
-    "buttons",
-    "model",
-    "panel",
-    "settings"
-   ],
-   "hosts": [],
-   "remote": false,
-   "sha256": "54722d196bd6cd2462113369cd0fd4721e0c5c57c5f5d6e0a94ebea91d2666b6",
-   "why": {
-    "model": "调用当前API进行修改或添加"
-   },
-   "read": true
-  },
-  "thumb": "thumbs/91.91.webp",
-  "previews": [],
-  "file": {
-   "tag": "p-2026-12",
-   "name": "91.91-1.0.7.json",
-   "size": 943397,
-   "sha256": "f65f7c6af4307ffc6011771f2f69239908bace3db2d4988636312ff414e33497"
-  },
-  "older": [
-   {
-    "version": "1.0.5",
-    "changes": "主要修复：\n不再写死 主角.背包。插件优先使用显式设置路径；默认路径无效时，按当前故事状态中的变量名和数据结构寻找唯一的背包路径。有多个候选时不猜。\n识别 MVU 册子后，按卡片的数量和说明字段双向同步；首次迁移合并已有物品，后续以卡片状态为准，避免删除的物品重启后又出现。\n修复了册子写入等待逻辑缺失的问题。数组卡仍保留 0.42 的购买、丢弃和 [获得:梨x2] 结算行为。\n更正模型权限说明：按钮触发的模型请求会把所需上下文发送到当前配置的模型服务；插件没有 net 能力，也不另行上传本地数据。\n实际验证",
-    "file": {
-     "tag": "p-2026-12",
-     "name": "91.91-1.0.5.json",
-     "size": 542183,
-     "sha256": "c6d00e40a7a5cf28c95d426652e6181d0befc25273eaa3384896143ff1e073fb"
-    }
-   },
-   {
-    "version": "1.0.3",
-    "changes": "修复：背包不进入故事变量和状态栏\n\n**原因**：0.40 将数据存为聊天附加变量 `rpg.inventory`。这属于插件自己的对话数据，不属于卡片最新楼层的 MVU `stat_data`。预设状态栏和酒馆助手读取故事状态，所以不会看到新增物品。\n\n**改动**：每次插件保存背包时，保留 `rpg.inventory` 原数据，同时将同一份物品数组写入最新楼层的 MVU 故事变量。这样酒馆助手可通过最新楼层变量读取，预设状态栏也能读取这个故事状态。覆盖面板添加、商店购买、出售/使用、剧情标记、任务奖励、备份导入和清空等所有经过统一存储函数的背包更新。\n\n**变量路径设置**：插件「设置页」新增「同步到卡片状态栏的物品变量路径」，默认 `背包`，支持点分路径（例如 `角色.背包`）；留空可关闭镜像。请将它设置为角色卡已有的状态栏字段路径。若角色卡的自定义状态栏没有配置该字段，需在角色卡状态栏里添加此字段；变量写入不会自动改角色卡的显示布局。旧版本已保存的背包仍保留在 `rpg.inventory`，首次新版本写入或修改背包时会同步到故事状态。",
-    "file": {
-     "tag": "p-2026-12",
-     "name": "91.91-1.0.3.json",
-     "size": 510352,
-     "sha256": "bd4288bf48e68f102429ecf4b300048c81e0a07f0efa95c416e660e5cbf173ef"
-    }
-   }
-  ],
-  "contains": {},
-  "tokens": {
-   "constant": 0,
-   "total": 0
-  },
-  "review": {
-   "at": "2026-12-31T14:15:54.581Z",
-   "fileSha256": "f65f7c6af4307ffc6011771f2f69239908bace3db2d4988636312ff414e33497"
   }
  },
  {
@@ -1101,7 +1007,7 @@
    "previews/cuimdashi.zhengwenchongxie-12-f388330d4418.png"
   ],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cuimdashi.zhengwenchongxie-1.3.5.json",
    "size": 296935,
    "sha256": "d67c5d64714bf571dc8142aa10f1093f8eeab1f1f22df18055b30d71aff0a6de"
@@ -1111,7 +1017,7 @@
     "version": "1.3.4",
     "changes": "改了很多",
     "file": {
-     "tag": "p-2026-12",
+     "tag": "p-2027-01",
      "name": "cuimdashi.zhengwenchongxie-1.3.4.json",
      "size": 293134,
      "sha256": "5f7609e71f54559dbacf02174135740fae44bc0f9ba55e308a1fbc525c1a9cb3"
@@ -1124,7 +1030,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "d67c5d64714bf571dc8142aa10f1093f8eeab1f1f22df18055b30d71aff0a6de"
   }
  },
@@ -1195,7 +1101,7 @@
   "thumb": "thumbs/cicala.story-journal.webp",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "cicala.story-journal-2.0.0-beta.9.json",
    "size": 522563,
    "sha256": "f3928e65d5f533afc993e193f91846ad7c302b9aaaebabd0d2e877fbab3812b3"
@@ -1205,7 +1111,7 @@
     "version": "2.0.0-beta.8",
     "changes": "AI 提炼不再因为「秘密」「不知道」「别告诉我」这类平常的话整轮跳过，由提炼模型逐条标注知情范围；只有写明「仅玩家可见」「场外旁白」的，或你亲手设为受限、删掉的内容，才先留在本地。「继续」这样的短句不再连累别的轮次。没交给 AI 的会写明是哪一轮、什么原因，可以点「仍然交给 AI」。以前被拦下的轮次，用「重新提炼记忆」就能补上。",
     "file": {
-     "tag": "p-2026-12",
+     "tag": "p-2027-01",
      "name": "cicala.story-journal-2.0.0-beta.8.json",
      "size": 514274,
      "sha256": "27b9484e106b28fa547b0625a577897ad115b2fc5a7d4a809f904fef79cdb6d9"
@@ -1215,7 +1121,7 @@
     "version": "2.0.0-beta.7",
     "changes": "可以多选手记一次删除，删错了在「最近删除」撤回，以前删的也能找回最近几次。在手机上玩的轮次不再漏整理：本地摘录会自动补上，AI 提炼会提示还有几轮没整理，点一下再调用模型。自动整理暂停时写明原因和恢复办法。",
     "file": {
-     "tag": "p-2026-12",
+     "tag": "p-2027-01",
      "name": "cicala.story-journal-2.0.0-beta.7.json",
      "size": 493275,
      "sha256": "5c0d31e089be61376ddc243c453bcbfaa6f7b381e346c5a84793b305b5a7c05f"
@@ -1228,7 +1134,7 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "f3928e65d5f533afc993e193f91846ad7c302b9aaaebabd0d2e877fbab3812b3"
   }
  },
@@ -1295,7 +1201,7 @@
   "thumb": "",
   "previews": [],
   "file": {
-   "tag": "p-2026-12",
+   "tag": "p-2027-01",
    "name": "lantern-desk.ruby-analyzer-for-cica-1.0.1.json",
    "size": 35198,
    "sha256": "d6b81afea360d48085d9cb767978c405c222b00338079282b7df836a6e32974a"
@@ -1307,8 +1213,193 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
+   "at": "2027-01-01T06:18:31.258Z",
    "fileSha256": "d6b81afea360d48085d9cb767978c405c222b00338079282b7df836a6e32974a"
+  }
+ },
+ {
+  "author": {
+   "key": "a32eac9061f0e398",
+   "name": "极其猫"
+  },
+  "tags": [
+   "工具",
+   "界面",
+   "UI",
+   "按钮"
+  ],
+  "language": "zh",
+  "createdAt": "2027-01-01T05:41:06.655Z",
+  "updatedAt": "2027-01-01T05:41:06.655Z",
+  "serial": 1,
+  "id": "gemini.sidebar-buttons-always",
+  "type": "extension",
+  "name": "侧边栏按钮常驻显示",
+  "version": "1.1.0",
+  "summary": "侧边栏角色卡与对话按钮常驻显示",
+  "description": "让移动端也能清晰看到侧边栏角色卡与对话按钮（右侧按钮）",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [
+   "仅修改按钮显示与否。不生成内容。"
+  ],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "credits": [
+   {
+    "name": "碳基米",
+    "role": "coding",
+    "handle": ""
+   }
+  ],
+  "changes": "",
+  "requires": {
+   "app": "4.0.1",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 1,
+   "server": 0,
+   "page": 1,
+   "uses": [],
+   "hosts": [],
+   "remote": false,
+   "sha256": "2c3023b55791cc093c9713b9b5bc073660b11ed9e3e95e1e097713a0310a79cd",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/gemini.sidebar-buttons-always.webp",
+  "previews": [
+   "previews/gemini.sidebar-buttons-always-1-2cfc0c4b9149.jpg",
+   "previews/gemini.sidebar-buttons-always-2-4f98d8424c2b.jpg"
+  ],
+  "file": {
+   "tag": "p-2027-01",
+   "name": "gemini.sidebar-buttons-always-1.1.0.cicaext",
+   "size": 20202,
+   "sha256": "9aa89230604f24c6d19653efd415c07c06f6033e1f70ccdd9c089ec72ebbe721"
+  },
+  "older": [],
+  "contains": {},
+  "extension": {
+   "id": "sidebar-buttons-always",
+   "tested": "4.0",
+   "source": ""
+  },
+  "access": {
+   "look": "让侧边栏角色卡与对话按钮常驻显示，主要用于移动端。"
+  },
+  "hosts": [],
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2027-01-01T06:18:31.258Z",
+   "fileSha256": "9aa89230604f24c6d19653efd415c07c06f6033e1f70ccdd9c089ec72ebbe721"
+  }
+ },
+ {
+  "author": {
+   "key": "db801d0fc7032b6f",
+   "name": "沐"
+  },
+  "tags": [
+   "插件",
+   "日历",
+   "约定",
+   "AI识别",
+   "AI判断",
+   "今日行程",
+   "时间框",
+   "角色卡适配"
+  ],
+  "language": "zh",
+  "createdAt": "2027-01-01T05:41:09.222Z",
+  "updatedAt": "2027-01-01T05:41:09.222Z",
+  "serial": 1,
+  "id": "znzn.xingjian-calendar",
+  "type": "plugin",
+  "name": "浮窗日历",
+  "version": "1.6.62",
+  "summary": "把故事时间、约定与今日行程收进一扇浮窗：从时间框读取当前时点，自动收集单次与每周约定；AI 总开关默认关闭，开启后通过酒馆模型 API 调用所选模型做识别、判断与适配，不自动发送消息或改写正文。需要 CicaTavern 4.0.1 或更新版本。",
+  "description": "浮窗日历把故事时间、约定和今日行程放进同一扇浮窗。它只做时间与日程管理：不自动发送消息、不改写正文，也不替你或角色做决定。\n\n【支持版本】\n需要 CicaTavern 4.0.1 或更新版本。CicaTavern 4.0.0 及更早版本不支持 1.6.62，请继续使用 1.6.61。4.0.1 起插件调用模型的输出额度更高，适配配置也可以按角色卡保存。\n\n【核心功能】\n· 时间与月历：从最新回复的时间框读取故事日期、星期和时间；支持手动设置当前日期、翻月查看、节日/节气与休班提醒。\n· 约定：自动收集回复里明确写出的单次和每周重复约定；可手动补记、修改、删除；卡片上可直接切换「每周重复 / 一次性」。重复约定可只改一次、跳过一次，删除时可选只删本次或删除全部。\n· 今日行程与跳转：显示当前、下一段和当天固定行程；「赴约」「日期跳转」「快进」由插件算好目标时间后填入输入框，保留已有草稿，由你确认后发送。\n\n【AI 与模型 API】\nAI 功能总开关默认关闭，识别模型默认未选择。模型由你自己在酒馆里配置：先在模型供应商里准备可用模型，再到「设置 → AI 识别」选择本插件专用的识别模型。只有开启总开关并选好模型后，AI 才会通过酒馆的模型 API 工作：\n· AI 识别约定：检查最新回复，补充复杂或拆句的约定。\n· AI 判断完成 / 失约：约定时间到点后，结合后续剧情判断结果。\n· AI 校对：检查未来自动识别约定是否仍然成立（含每周重复的约定）。\n· AI 适配角色卡：读取当前角色卡和相关世界书，生成角色、地点、时间框、固定行程等配置。适配结果按角色卡保存，新对话会自动沿用上次适配，不用重新调用模型；手动保存的配置也会同步给同卡后续对话。\n每次开启 AI 总开关都会弹窗说明大概 token 消耗和配置流程；AI 识别与判断还受各自子开关控制。调用使用你为插件选择的模型并消耗该模型额度；插件不接触 API Key，也不自行联网。模型未选择、调用失败或返回无效内容时不会改动已有约定。AI 适配只在点击时调用一次，不会按轮重算；适配请求最高申请 65,536 输出 token，实际额度取供应商设置的上限，建议为模型的思考留足输出空间。\n\n【其他】\n识别方式可在「AI 优先 / 仅 AI / 混合」间调整，默认 AI 优先；另有主动约定频率、天气、休班预告、行程轮换、每周休息日等设置，均可在插件内手动调整。插件不内置特定角色卡模板；换卡后可点「AI 适配这张卡」，也可手动编辑配置；未适配时仍可手动使用月历、约定与日期。不会自动代角色答应邀约，也不会回滚、删除或改写聊天消息。",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [
+   "只显示时间、行程与约定，不含成人内容",
+   "不自动生成、改写或续写故事正文",
+   "示例人物与截图文本均为虚构"
+  ],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "changes": "1.6.62：适配配置改为按角色卡保存，新对话自动沿用这张卡上次的 AI 适配，旧对话已有的配置也会补存；适配请求上限提高到 65,536，配合 CicaTavern 4.0.1 的高输出额度；最低要求 CicaTavern 4.0.1，4.0.0 及更早版本请继续用 1.6.61。1.6.61：约定卡支持每周重复/一次性双向切换，删除重复约定可选只删本次或全部；顶部移除节假日开关；AI 校对覆盖每周重复约定。",
+  "requires": {
+   "app": "4.0.1",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages",
+    "inject",
+    "buttons",
+    "model",
+    "system",
+    "panel",
+    "page",
+    "history",
+    "characters",
+    "books"
+   ],
+   "hosts": [],
+   "remote": false,
+   "sha256": "2ae2b7a6d4576c2aec69dacd88b58e2b63da895d67c1054425abfc6a661690cb",
+   "why": {
+    "model": "仅在 AI 功能总开关开启后，由已打开的 AI 识别 / AI 判断子开关按触发自动调用；AI 适配、重查本轮与 AI 校对只在点击时调用，同样需要总开关开启。每次使用插件专用识别模型：AI 适配发送角色卡与相关世界书节选、玩家名、对话标题；重查本轮发送当前时点、最近玩家消息与最新回复（必要时也判断到点约定）；AI 校对发送待校对约定与相关对话摘录；AI 判断发送到点约定与对话摘录。按所选模型计费；未选模型、失败或无效时不改数据，不自动重试（识别空结果复查除外）。"
+   },
+   "read": true
+  },
+  "thumb": "thumbs/znzn.xingjian-calendar.png",
+  "previews": [
+   "previews/znzn.xingjian-calendar-1-cf6fb5a53981.png",
+   "previews/znzn.xingjian-calendar-2-e78b29e32837.png",
+   "previews/znzn.xingjian-calendar-3-7a62a594c5d2.png",
+   "previews/znzn.xingjian-calendar-4-d1fabcf4f0c5.png",
+   "previews/znzn.xingjian-calendar-5-54d3dfeb8855.png"
+  ],
+  "file": {
+   "tag": "p-2027-01",
+   "name": "znzn.xingjian-calendar-1.6.62.json",
+   "size": 1206831,
+   "sha256": "c0588348b6174b3967e2ed9bb7c069e49879861195afbf3e998946bce6200b41"
+  },
+  "older": [],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2027-01-01T06:18:31.258Z",
+   "fileSha256": "c0588348b6174b3967e2ed9bb7c069e49879861195afbf3e998946bce6200b41"
   }
  },
  {
@@ -1323,19 +1414,18 @@
    "本地扫描",
    "锚点卡",
    "审稿",
-   "提醒",
-   "主题"
+   "提醒"
   ],
   "language": "zh",
   "createdAt": "2026-12-30T18:15:01.470Z",
-  "updatedAt": "2026-12-31T14:15:00.975Z",
+  "updatedAt": "2027-01-01T05:41:09.878Z",
   "serial": 1,
   "id": "znzn.drift-review",
   "type": "plugin",
   "name": "防跑偏审稿",
-  "version": "1.5.7",
-  "summary": "先在本机扫描禁用词、重复与数字密度，需要时用单独选择的模型审同梗换皮、新设定、用户边界与篇幅注水；纯数字密度可点「AI 分析」按情况选择处理方式，只提醒、不改正文。",
-  "description": "防跑偏审稿是一个本地优先的 CicaTavern 审稿插件：它只读当前分支最新的 AI 回复与右栏锚点卡，只做审稿、提醒和定位；不自动改写、回滚、分支、隐藏、压缩或删除任何内容，也不写记忆或存档。\n\n【本地先审】\n· 禁用词与口癖：把不想再看到的词或称呼逐行写进禁用词表，按字面逐条核对；命中后在最新一条 AI 回复下方提醒。\n· 重复片段：比较最近两条可见 AI 回复，相同的连续文字达到阈值（默认 16 字，可调 4–200）时提醒。\n· 数字/日期密度：清理掉变量更新、自查、时间框、选项等控制块后，日期、时刻、带具体单位的数量和金额等表达过密时提醒（默认至少 8 个且每千字 ≥12 个，可在设置页调整）。不把「一次、一个、四条」这类口语量词、孤立个位数字和「一块」这类歧义量词算进去。仅数字密度命中时会明确提醒「不一定是问题，时间线密集的故事可能天然偏高，请结合剧情谨慎判断」，不会自动调用模型。\n· 只扫描最新一条可见 AI 回复；用户消息、隐藏回复和空回复不提示。0 轮新对话的卡片开场白（根消息）不算 AI 回复，不会被扫描、计数或触发审稿。\n\n【可选的一次 AI 审稿】\n· 输入栏有「审一下」按钮，可随时手动审一次。默认周期审稿：省每 10 条 AI 回复、均衡每 4 条（默认）、严格每条，也支持自定义 1–50 条；禁用词/重复片段本地命中或手动点「审一下」会触发，审完清零；纯数字密度不自动触发。\n· 审稿模型优先使用你为这个插件单独选择的模型（例如 GLM-5.3-Flash / MiMo-V2.6-Flash），未选择时回退辅助模型；两者都不可用就不调用，不弹错误框，不自动重试。\n· 调用使用 context:'none'，只发送锚点卡（当前目标/最近动机、正典、旧梗、文风）与最近 2～3 条 AI 回复摘录，不发送整张卡、世界书、用户消息或整段对话；默认输出上限 600 token，一次只调用一次。摘录会标注实际总字数；开启篇幅维度时最新回复给模型看更完整的摘录（约 1800 字，超出标注节选）。\n· 可分别开关四个审查维度：同梗换皮与跨轮复读、新设定或新专有名词、用户边界与角色主动性、篇幅/注水（过长铺垫、重复描写凑字数等）。模型返回严格 JSON，插件逐字校验原句；证据不存在的命中会被丢弃，非法 JSON 或模型失败按未审出处理。\n· 纯数字密度提示上有「AI 分析」按钮：点击后才调用一次模型，结合实际时间线给出判断、原文依据与 2–3 个推荐选项（保留现状、下一轮提醒、打开密度设置），由用户选择后才生效。\n· 这是可选功能：关闭「启用 AI 审稿」后只剩本地扫描，不调用任何模型；开启时按所选模型计费。\n\n【提醒与下一轮】\n· 命中后由 CicaTavern 宿主在最新回复下方挂一行提示：疑似同梗换皮、新设定、边界失守、篇幅注水、禁用词、重复片段或数字过密等；点「看证据」查看原句与楼层。纯数字密度提示的按钮为「看证据 / AI 分析 / 忽略」，其余提示为「看证据 / 下一轮提醒 / 忽略」。\n· 点「忽略」后，同一楼同一问题不再提醒；新问题仍可再次提醒。\n· 点「下一轮提醒」后，插件才会用固定单槽位给主模型写一条不超过 80 字的正面短指令，且只在下一轮生效一次；没有命中或没有点击时不会注入任何内容。连续点击只替换同一条，不堆叠。\n· 不常驻追加系统提示，不改写请求，不自动执行回滚、分支、编辑、隐藏或压缩。\n\n【界面】\n· 设置页与右栏锚点卡支持浅色、深色、跟随主题三种外观；锚点卡按对话保存当前目标、固定事实/正典、禁止与旧梗清单、可选文风/长度。\n· 锚点不参与本地扫描，也不会注入主模型的对话上下文；只有开启 AI 审稿时，锚点才随审稿请求发给单独的审稿模型。\n\n适合想让长篇故事保持方向、又不想让额外模型自动干预正文的玩家。",
+  "version": "1.5.9",
+  "summary": "本机扫描禁用词、重复片段和数字密度；AI 审稿默认关闭，开启后由单独选择的模型审同梗换皮、新设定、用户边界与篇幅注水，可能产生额外 Token 消耗；只提醒、不改正文。",
+  "description": "防跑偏审稿只读当前分支里的 AI 回复与锚点卡，只提醒和定位，不改正文，也不自动回滚、分支、隐藏或压缩。\n\n【四块核心功能】\n1. 本地扫描：禁用词、与上一条 AI 回复的重复片段、数字/日期密度。数字偏密只提醒，不一定有问题；开启 AI 审稿后，可点「AI 分析」让模型判断。\n2. AI 审稿：启用后识别同梗换皮、没铺垫的新设定、替玩家行动/无视拒绝、篇幅注水（含“一句一行”的碎片化注水）。默认每 4 条 AI 回复审一次，可选省/严格/自定义档位，也可点输入栏「审一下」。\n3. 提醒与下一轮：命中后在最新回复下方给出原句和楼层，可「看证据」「忽略」；点「下一轮提醒」才会给主模型一条一次性短指令。篇幅注水时会指出最近一条未注水的回复楼层，可一键定位。\n4. 右栏锚点卡：按对话保存当前目标、正典、旧梗和文风；只作对照，不自动进入正文或主模型上下文；开启 AI 审稿时随摘录发给审稿模型。\n\n【费用】\nAI 审稿默认关闭。每次打开「启用 AI 审稿」前都会先弹出费用确认，确认并保存后才会调用所选审稿模型，可能产生额外 Token 消耗；保持关闭即纯本地扫描，不调用模型。",
   "rating": "all",
   "zone": "sfw",
   "ratingWhy": [
@@ -1350,7 +1440,7 @@
    "source": "原创",
    "basedOn": null
   },
-  "changes": "v1.5.7：只修正工坊投稿信息中的分级理由，插件功能、能力、界面与 1.5.6 完全相同。",
+  "changes": "相较上一正式上架版 1.5.7：① 增强 AI「篇幅 / 注水」维度——识别“一句一行”、占位对白等碎片化注水，加入段数、独立对白行、平均每段字数等结构统计，最新回复按开头/中段/结尾三段采样（约 2400 字）；篇幅命中时由模型标出最近一条未注水的旧回复，提示与证据给出楼层并可一键定位，方便自行重写或分支，插件不自动操作。② AI 审稿改为默认关闭：每次打开「启用 AI 审稿」开关前都先弹出费用确认（会调用所选模型并可能产生额外 Token 消耗），确认并保存后才生效；保持关闭即纯本地扫描，不调用模型。设置页新增常驻费用说明。其余功能不变。",
   "requires": {
    "app": "4.0.0",
    "features": {},
@@ -1372,31 +1462,43 @@
    ],
    "hosts": [],
    "remote": false,
-   "sha256": "88c76c0c93d84146211c7f31b499168c9db4404513da375375975347b980a6b5",
+   "sha256": "f45ac71305c8637637e6f5133fb7bb77b2e214265e4706ea84203347a943fd0c",
    "why": {
-    "model": "仅在用户手动点「审一下」、非纯密度的本地命中或达到审稿档位时，用单独选择的模型审一次最新 AI 回复；纯数字密度不自动调用，只在用户点提示上的「AI 分析」后调用一次，给出密度判断、原文依据与推荐选项。context 固定为 none，只发送锚点与最近 2–3 条 AI 回复摘录，优先使用专属模型、未配置时回退辅助模型；关闭 AI 审稿、未启用维度、没有可用模型或没有新回复时不调用；不自动重试。"
+    "model": "仅在已打开并保存「启用 AI 审稿」后，手动点「审一下」、非纯密度的本地命中或达到审稿档位时，用单独选择的模型审一次最新 AI 回复；每次打开该开关前会先确认费用。纯数字密度不自动调用，只在用户点提示上的「AI 分析」后调用一次，给出密度判断、原文依据与推荐选项。context 固定为 none，只发送锚点与最近 2–3 条 AI 回复摘录，优先使用专属模型、未配置时回退辅助模型；关闭 AI 审稿、未启用维度、没有可用模型或没有新回复时不调用；不自动重试。"
    },
    "read": true
   },
   "thumb": "thumbs/znzn.drift-review.png",
   "previews": [
-   "previews/znzn.drift-review-1-708b602d2574.png",
-   "previews/znzn.drift-review-2-52fd76f33ea3.png",
-   "previews/znzn.drift-review-3-85d0765e0ab5.png",
-   "previews/znzn.drift-review-4-43fd5c359b37.png"
+   "previews/znzn.drift-review-1-159b21874473.png",
+   "previews/znzn.drift-review-2-79091d837163.png",
+   "previews/znzn.drift-review-3-69a0085b60c3.png",
+   "previews/znzn.drift-review-4-9c4649d42a64.png",
+   "previews/znzn.drift-review-5-206e935b6815.png",
+   "previews/znzn.drift-review-6-42ace5028998.png"
   ],
   "file": {
-   "tag": "p-2026-12",
-   "name": "znzn.drift-review-1.5.7.json",
-   "size": 155222,
-   "sha256": "a8d716b873e0a64b2788ee8278ab46a2475a251b1602ba04bdc24b0185f65fc6"
+   "tag": "p-2027-01",
+   "name": "znzn.drift-review-1.5.9.json",
+   "size": 166668,
+   "sha256": "39760659b375f3145d680f00a9b80448b46dd4eb0d6d0c40c47dd1c65ac8a4f0"
   },
   "older": [
+   {
+    "version": "1.5.7",
+    "changes": "v1.5.7：只修正工坊投稿信息中的分级理由，插件功能、能力、界面与 1.5.6 完全相同。",
+    "file": {
+     "tag": "p-2027-01",
+     "name": "znzn.drift-review-1.5.7.json",
+     "size": 155222,
+     "sha256": "a8d716b873e0a64b2788ee8278ab46a2475a251b1602ba04bdc24b0185f65fc6"
+    }
+   },
    {
     "version": "1.4.0",
     "changes": "",
     "file": {
-     "tag": "p-2026-12",
+     "tag": "p-2027-01",
      "name": "znzn.drift-review-1.4.0.json",
      "size": 83869,
      "sha256": "3b9f60e52853171561e494eaae4133cc33276be0492b69fc7616518c074f389e"
@@ -1409,8 +1511,114 @@
    "total": 0
   },
   "review": {
-   "at": "2026-12-31T14:15:54.581Z",
-   "fileSha256": "a8d716b873e0a64b2788ee8278ab46a2475a251b1602ba04bdc24b0185f65fc6"
+   "at": "2027-01-01T06:18:31.258Z",
+   "fileSha256": "39760659b375f3145d680f00a9b80448b46dd4eb0d6d0c40c47dd1c65ac8a4f0"
+  }
+ },
+ {
+  "author": {
+   "key": "f15f62eecc1cd123",
+   "name": "度"
+  },
+  "tags": [],
+  "language": "zh",
+  "createdAt": "2026-12-11T13:01:04.205Z",
+  "updatedAt": "2027-01-01T05:41:10.577Z",
+  "serial": 1,
+  "id": "91.91",
+  "type": "plugin",
+  "name": "背包面板 0.50.1",
+  "version": "1.0.13",
+  "summary": "可以用于修改背包、状态、技能、钱包、商店、任务一体化的游戏化面板，与剧情双向联动，无需修改角色",
+  "description": "一体化面板，支持记忆、调整、添加背包、状态、技能、钱包、商店与任务，并与剧情双向联动，无需修改角色卡。感谢 @小蝉 十分感谢老哥帮我修复 bug🌹",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": false,
+   "source": "原创",
+   "basedOn": null
+  },
+  "credits": [
+   {
+    "name": "小蝉",
+    "role": "",
+    "handle": ""
+   }
+  ],
+  "changes": "修复了一些小问题，并且更新了一些内容\n1.直接按原文整理：首次选择楼层即可使用，无需先调用模型，也不消耗本次模型额度。\n2.超长记忆分卷：支持自动拆分、保存、回读和完整性校验。\n3.智能等待：整理期间遇到聊天正在生成，等待回复结束后核对原文并继续。\n4.断点恢复：修复多批整理过程中误判数据变化、导致任务暂停的问题。\n5.楼层选择：支持非连续选择、重叠去重及隐藏消息排除",
+  "requires": {
+   "app": "4.0.0",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 3,
+   "server": 0,
+   "page": 3,
+   "uses": [
+    "vars",
+    "messages",
+    "book",
+    "inject",
+    "buttons",
+    "model",
+    "panel",
+    "settings",
+    "history"
+   ],
+   "hosts": [
+    "www.bing.com",
+    "www.google.com"
+   ],
+   "remote": false,
+   "sha256": "91ce5168401f25bb48ad17909a489770b9a6e16db2fdf430772ceaab83bb9127",
+   "why": {
+    "model": "调用当前API进行修改或添加"
+   },
+   "read": true
+  },
+  "thumb": "thumbs/91.91.webp",
+  "previews": [],
+  "file": {
+   "tag": "p-2027-01",
+   "name": "91.91-1.0.13.json",
+   "size": 1024702,
+   "sha256": "3af9bd7d760b33078e1fbbbc21123e173d06221a007f3ff5b1374d4ade465003"
+  },
+  "older": [
+   {
+    "version": "1.0.7",
+    "changes": "复用原脚本的对话变量、配置、库存同步与结算机制。原生右栏与快捷窗口互相通知数据变化。切换对话时关闭快捷窗口。等待玩家身份时若已经切走，延迟结果不会再盖住背包。\n- 原版的 MVU 数组及册子识别、回复重生成与版本切换、物品结算、技能、任务、商店和备份格式保留。本次未对某张角色卡单独写入规则，也未改变背包容量或物品数量",
+    "file": {
+     "tag": "p-2027-01",
+     "name": "91.91-1.0.7.json",
+     "size": 943397,
+     "sha256": "f65f7c6af4307ffc6011771f2f69239908bace3db2d4988636312ff414e33497"
+    }
+   },
+   {
+    "version": "1.0.5",
+    "changes": "主要修复：\n不再写死 主角.背包。插件优先使用显式设置路径；默认路径无效时，按当前故事状态中的变量名和数据结构寻找唯一的背包路径。有多个候选时不猜。\n识别 MVU 册子后，按卡片的数量和说明字段双向同步；首次迁移合并已有物品，后续以卡片状态为准，避免删除的物品重启后又出现。\n修复了册子写入等待逻辑缺失的问题。数组卡仍保留 0.42 的购买、丢弃和 [获得:梨x2] 结算行为。\n更正模型权限说明：按钮触发的模型请求会把所需上下文发送到当前配置的模型服务；插件没有 net 能力，也不另行上传本地数据。\n实际验证",
+    "file": {
+     "tag": "p-2027-01",
+     "name": "91.91-1.0.5.json",
+     "size": 542183,
+     "sha256": "c6d00e40a7a5cf28c95d426652e6181d0befc25273eaa3384896143ff1e073fb"
+    }
+   }
+  ],
+  "contains": {},
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2027-01-01T06:18:31.258Z",
+   "fileSha256": "3af9bd7d760b33078e1fbbbc21123e173d06221a007f3ff5b1374d4ade465003"
   }
  }
 ]
