@@ -71,7 +71,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "3378d04ef1f93f3c59bd9c45c2309f85a2690fd4decec4f3fe870b133959360a"
   }
  },
@@ -146,7 +146,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "7ac5536ac52084fb1c945f5c690c03ad8696a4f13c89073d3526db1cce351c15"
   }
  },
@@ -217,7 +217,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "313aa6f64efae0b52a2291e03f884562f14a283ec626088d41183ff2f78c289f"
   }
  },
@@ -291,7 +291,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "b14c7eb8dc49786c9fd2e429f11b3e05fb846aa09782928467ef8e86adaa91c3"
   }
  },
@@ -362,7 +362,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "b09fbe0ca7666e44791d59be322a4aaa0da7b7ec094ba3c893b09e84e7114a80"
   }
  },
@@ -441,7 +441,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "e30cbd72da36876e6891644e809b082194b67fc0e829ba3d44e66e0efcf87cfa"
   }
  },
@@ -509,7 +509,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "d24bc8bee0ca8e854813d04df3da22531413e1e42a1a06cf7df4ce46444371a5"
   }
  },
@@ -595,7 +595,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "5a479fa7ed0dccdd4c02f82b436d74efbf5e61fb63c648aee732da6ca795586d"
   }
  },
@@ -684,7 +684,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "de723cd19e523adcde91eaee391e759496743b263965fa547af8f0624957828f"
   }
  },
@@ -762,7 +762,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "3edeb1368a38c9f913c7dd1b5bd38c84634d11242cc32b5a2ebab66472cc249f"
   }
  },
@@ -846,7 +846,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "631d008a62eb8d20212c6af6bd73cd8f9ae4693950c6764bd7af3e9a26070301"
   }
  },
@@ -931,7 +931,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "6311a7c201f40d1b9665cbd854cfe5077186506a51605a9dc88711dccc370bfb"
   }
  },
@@ -1030,7 +1030,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "d67c5d64714bf571dc8142aa10f1093f8eeab1f1f22df18055b30d71aff0a6de"
   }
  },
@@ -1109,97 +1109,8 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "d6b81afea360d48085d9cb767978c405c222b00338079282b7df836a6e32974a"
-  }
- },
- {
-  "author": {
-   "key": "a32eac9061f0e398",
-   "name": "极其猫"
-  },
-  "tags": [
-   "工具",
-   "界面",
-   "UI",
-   "按钮"
-  ],
-  "language": "zh",
-  "createdAt": "2027-01-01T05:41:06.655Z",
-  "updatedAt": "2027-01-01T05:41:06.655Z",
-  "serial": 1,
-  "id": "gemini.sidebar-buttons-always",
-  "type": "extension",
-  "name": "侧边栏按钮常驻显示",
-  "version": "1.1.0",
-  "summary": "侧边栏角色卡与对话按钮常驻显示",
-  "description": "让移动端也能清晰看到侧边栏角色卡与对话按钮（右侧按钮）",
-  "rating": "all",
-  "zone": "sfw",
-  "ratingWhy": [
-   "仅修改按钮显示与否。不生成内容。"
-  ],
-  "terms": {
-   "repost": true,
-   "remix": true,
-   "credit": true,
-   "source": "原创",
-   "basedOn": null
-  },
-  "credits": [
-   {
-    "name": "碳基米",
-    "role": "coding",
-    "handle": ""
-   }
-  ],
-  "changes": "",
-  "requires": {
-   "app": "4.0.1",
-   "features": {},
-   "items": []
-  },
-  "conflicts": [],
-  "scripts": {
-   "count": 1,
-   "server": 0,
-   "page": 1,
-   "uses": [],
-   "hosts": [],
-   "remote": false,
-   "sha256": "2c3023b55791cc093c9713b9b5bc073660b11ed9e3e95e1e097713a0310a79cd",
-   "why": {},
-   "read": true
-  },
-  "thumb": "thumbs/gemini.sidebar-buttons-always.webp",
-  "previews": [
-   "previews/gemini.sidebar-buttons-always-1-2cfc0c4b9149.jpg",
-   "previews/gemini.sidebar-buttons-always-2-4f98d8424c2b.jpg"
-  ],
-  "file": {
-   "tag": "p-2027-01",
-   "name": "gemini.sidebar-buttons-always-1.1.0.cicaext",
-   "size": 20202,
-   "sha256": "9aa89230604f24c6d19653efd415c07c06f6033e1f70ccdd9c089ec72ebbe721"
-  },
-  "older": [],
-  "contains": {},
-  "extension": {
-   "id": "sidebar-buttons-always",
-   "tested": "4.0",
-   "source": ""
-  },
-  "access": {
-   "look": "让侧边栏角色卡与对话按钮常驻显示，主要用于移动端。"
-  },
-  "hosts": [],
-  "tokens": {
-   "constant": 0,
-   "total": 0
-  },
-  "review": {
-   "at": "2027-01-01T07:12:21.201Z",
-   "fileSha256": "9aa89230604f24c6d19653efd415c07c06f6033e1f70ccdd9c089ec72ebbe721"
   }
  },
  {
@@ -1294,7 +1205,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "c0588348b6174b3967e2ed9bb7c069e49879861195afbf3e998946bce6200b41"
   }
  },
@@ -1407,7 +1318,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "39760659b375f3145d680f00a9b80448b46dd4eb0d6d0c40c47dd1c65ac8a4f0"
   }
  },
@@ -1513,7 +1424,7 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "3af9bd7d760b33078e1fbbbc21123e173d06221a007f3ff5b1374d4ade465003"
   }
  },
@@ -1617,8 +1528,108 @@
    "total": 0
   },
   "review": {
-   "at": "2027-01-01T07:12:21.201Z",
+   "at": "2027-01-01T16:45:51.607Z",
    "fileSha256": "81fba0f3dbd95c1fbfedb6bb6f425a06290d51dfb35934f0aa6b7c2996fea350"
+  }
+ },
+ {
+  "author": {
+   "key": "a32eac9061f0e398",
+   "name": "极其猫"
+  },
+  "tags": [
+   "工具",
+   "界面",
+   "UI",
+   "按钮"
+  ],
+  "language": "zh",
+  "createdAt": "2027-01-01T05:41:06.655Z",
+  "updatedAt": "2027-01-01T16:44:31.338Z",
+  "serial": 1,
+  "id": "gemini.sidebar-buttons-always",
+  "type": "extension",
+  "name": "侧边栏按钮常驻显示",
+  "version": "1.1.1",
+  "summary": "侧边栏角色卡与对话按钮常驻显示",
+  "description": "让移动端也能清晰看到侧边栏角色卡与对话按钮（右侧按钮）",
+  "rating": "all",
+  "zone": "sfw",
+  "ratingWhy": [
+   "仅修改按钮显示与否。不生成内容。"
+  ],
+  "terms": {
+   "repost": true,
+   "remix": true,
+   "credit": true,
+   "source": "原创",
+   "basedOn": null
+  },
+  "credits": [
+   {
+    "name": "碳基米",
+    "role": "coding",
+    "handle": ""
+   }
+  ],
+  "changes": "1.1.1：优化长列表性能——将侧边栏连续 DOM 变动合并为每帧处理一次，并优先只增量检查新增或发生变动的列表行。",
+  "requires": {
+   "app": "4.0.1",
+   "features": {},
+   "items": []
+  },
+  "conflicts": [],
+  "scripts": {
+   "count": 1,
+   "server": 0,
+   "page": 1,
+   "uses": [],
+   "hosts": [],
+   "remote": false,
+   "sha256": "2348efad483b6312413eacec68769a4417943aaedcb71265c6450e8fcb6e7c6e",
+   "why": {},
+   "read": true
+  },
+  "thumb": "thumbs/gemini.sidebar-buttons-always.webp",
+  "previews": [
+   "previews/gemini.sidebar-buttons-always-1-2cfc0c4b9149.jpg",
+   "previews/gemini.sidebar-buttons-always-2-4f98d8424c2b.jpg"
+  ],
+  "file": {
+   "tag": "p-2027-01",
+   "name": "gemini.sidebar-buttons-always-1.1.1.cicaext",
+   "size": 25629,
+   "sha256": "688d0423ed534f517bb0ffef446756d5f6f980350361cd3d17e829a9d4cb0892"
+  },
+  "older": [
+   {
+    "version": "1.1.0",
+    "changes": "",
+    "file": {
+     "tag": "p-2027-01",
+     "name": "gemini.sidebar-buttons-always-1.1.0.cicaext",
+     "size": 20202,
+     "sha256": "9aa89230604f24c6d19653efd415c07c06f6033e1f70ccdd9c089ec72ebbe721"
+    }
+   }
+  ],
+  "contains": {},
+  "extension": {
+   "id": "sidebar-buttons-always",
+   "tested": "4.0",
+   "source": ""
+  },
+  "access": {
+   "look": "让侧边栏角色卡与对话按钮常驻显示，主要用于移动端。"
+  },
+  "hosts": [],
+  "tokens": {
+   "constant": 0,
+   "total": 0
+  },
+  "review": {
+   "at": "2027-01-01T16:45:51.607Z",
+   "fileSha256": "688d0423ed534f517bb0ffef446756d5f6f980350361cd3d17e829a9d4cb0892"
   }
  }
 ]
