@@ -79,7 +79,7 @@
    "total": 345045
   },
   "review": {
-   "at": "2027-01-01T16:45:51.607Z",
+   "at": "2027-01-02T10:52:22.120Z",
    "fileSha256": "c1a65a2200f4eb2c65d1f207eb77e703e60229e31a9a959ac5f5b63096be4c22"
   }
  },
@@ -164,7 +164,7 @@
    "total": 40538
   },
   "review": {
-   "at": "2027-01-01T16:45:51.607Z",
+   "at": "2027-01-02T10:52:22.120Z",
    "fileSha256": "06919a17e00258657439cbbc4ec06dda3a462bd845750acfee3702b98c018cf3"
   }
  },
@@ -271,7 +271,7 @@
    "total": 22723
   },
   "review": {
-   "at": "2027-01-01T16:45:51.607Z",
+   "at": "2027-01-02T10:52:22.120Z",
    "fileSha256": "eeb2234e53b8a2be70e3214d8f4ed55460772327d2e498d46fc35ee01883f8d3"
   }
  },
@@ -292,12 +292,12 @@
   ],
   "language": "zh",
   "createdAt": "2026-12-28T12:40:04.096Z",
-  "updatedAt": "2027-01-01T16:44:32.325Z",
+  "updatedAt": "2027-01-02T10:50:53.831Z",
   "serial": 1,
   "id": "gemini.fate-dice",
   "type": "card",
   "name": "方块对决·命运博弈",
-  "version": "1.4.8",
+  "version": "1.4.9",
   "summary": "鸣潮🎲投骰子游戏，二次创作，纯游戏卡，无剧情。",
   "description": "《方块对决·命运博弈》CicaTavern 4.0 交互卡片界面作品。本角色卡许可证为MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating（许可的详细条款请查看https://github.com/the-shop/mitnc/blob/main/LICENSE）\n\n本角色卡是鸣潮的二次创作。没有剧情，就是个投骰子小游戏。\n一局游戏时间短，节奏快，适合无聊的时候来一局。挑战所有NPC达成全收集吧！\n*角色卡内所有图片素材均为gpt image创作。*\n\n方块游戏玩法请查看大厅界面右上角的📖规则手册。\n\n1. 支持全屏模式（点击右上角 ⛶ 全屏按钮（再次点击恢复），或点击输入框上方的「🎲 全屏棋盘」按钮），不随聊天消息滚动；仅最新楼层渲染可交互大厅，对局进行期间自动锁定聊天输入框防止误建楼层。\n2. 对局内配备独立角色头像对话气泡与「💬 回话」按钮（牌桌实时回怼不新建楼层）。\n3. 支持在主聊天直接挑衅角色主动触发开局、跨场景寻找对手自动建楼层移动、对局结束自动发送战果触发赛后剧情回复。\n4. 辅助模型可在 CicaTavern「设置 → 配图与朗读 → 配图 → 画面提示词 → 辅助模型」中全局指定，未设置时自动使用当前对话模型。\n\n注意：必须关掉“世界书与状态-扫描与状态”中的“模型漏写行动选项时自动补写”功能。\n建议关掉预设中不必要的美化、格式、状态等条目。建议全屏游玩。更新后，重启并新建对话，避免旧版本缓存影响。\n*（对局锁定主聊天输入框时，脚本会清空输入框，这是防止触发bug的必要行为，是预期内的特性（对局过程会静默发送给模型），不是bug）*",
   "rating": "15",
@@ -329,7 +329,7 @@
     "handle": ""
    }
   ],
-  "changes": "1. 修复盘面无骰子时划动页面会偶发卡顿的问题；\n2. 消除光柱左右侧与底部生硬边缘、优化选定骰子时的光柱和透光效果。",
+  "changes": "1. 补全完整五材质物理声学合成器:  3～4 阶泛音 + 带通白噪声敲击瞬态（矿岩/檀木/金属）+ 118~165Hz 绒桌沉稳落点闷响 + 双骰互撞随机材质混音；\n2. 修复图片被沙盒 WebGL CORS 跨域拦截导致部分骰子贴图无法显示的问题。",
   "requires": {
    "app": "",
    "features": {
@@ -354,7 +354,7 @@
    ],
    "hosts": [],
    "remote": false,
-   "sha256": "f772a9220d0e8c7599d4ee526440aaff0e89509cbd5edb2adb62c1620b2f7a60",
+   "sha256": "b9d8f868bd4ec047c53f6f0a00140be47da6ff8ed37f8892c20a5b53e2f10fbb",
    "why": {
     "send": "自动移动到新场景、赛后自动发送战报并触发主对话回复",
     "model": "对手决定如何出牌、局内对话、赛后自动发送战报并触发主对话回复，未配置辅助模型时可能改用主对话模型"
@@ -372,11 +372,21 @@
   ],
   "file": {
    "tag": "p-2027-01",
-   "name": "gemini.fate-dice-1.4.8.cicapack",
-   "size": 108906597,
-   "sha256": "7878ed8ebc4ba9fb9d4a48d2d98c319581ce9b316ccfe4ed326e9fc1f16ab379"
+   "name": "gemini.fate-dice-1.4.9.cicapack",
+   "size": 115950965,
+   "sha256": "01137e459ec5267a3dbee809a77c42aff5c084fc5551ad6feaae7574827302de"
   },
   "older": [
+   {
+    "version": "1.4.8",
+    "changes": "1. 修复盘面无骰子时划动页面会偶发卡顿的问题；\n2. 消除光柱左右侧与底部生硬边缘、优化选定骰子时的光柱和透光效果。",
+    "file": {
+     "tag": "p-2027-01",
+     "name": "gemini.fate-dice-1.4.8.cicapack",
+     "size": 108906597,
+     "sha256": "7878ed8ebc4ba9fb9d4a48d2d98c319581ce9b316ccfe4ed326e9fc1f16ab379"
+    }
+   },
    {
     "version": "1.4.6",
     "changes": "选中骰子浮空缓慢自转 + 轻微呼吸浮动；底部细圆圈替换为立体光束",
@@ -385,16 +395,6 @@
      "name": "gemini.fate-dice-1.4.6.cicapack",
      "size": 108893349,
      "sha256": "0cea810029bc1d8eefcfd1ef78a455de4a2a17deca59af62509e388a3c0daec9"
-    }
-   },
-   {
-    "version": "1.4.5",
-    "changes": "使用threejs建模了全部骰子；优化了部分UI和操作。\n（对局锁定主聊天输入框时，脚本会暂存已有文字并清空输入框，这是防止触发bug的必要行为，是预期内的特性，不是bug。）",
-    "file": {
-     "tag": "p-2027-01",
-     "name": "gemini.fate-dice-1.4.5.cicapack",
-     "size": 108841701,
-     "sha256": "8ae57298ba1c6bc0019c26a764ba82671818d152ac7d1990ddcdab0d25406f50"
     }
    }
   ],
@@ -405,11 +405,11 @@
   },
   "tokens": {
    "constant": 3856,
-   "total": 411912
+   "total": 742084
   },
   "review": {
-   "at": "2027-01-01T16:45:51.607Z",
-   "fileSha256": "7878ed8ebc4ba9fb9d4a48d2d98c319581ce9b316ccfe4ed326e9fc1f16ab379"
+   "at": "2027-01-02T10:52:22.120Z",
+   "fileSha256": "01137e459ec5267a3dbee809a77c42aff5c084fc5551ad6feaae7574827302de"
   }
  }
 ]
